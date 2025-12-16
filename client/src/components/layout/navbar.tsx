@@ -19,13 +19,11 @@ export function Navbar() {
 
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
-          <a href="#features" className="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 transition-colors cursor-pointer">Características</a>
-          <a href="#how-it-works" className="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 transition-colors cursor-pointer">Cómo funciona</a>
-          <a href="#pricing" className="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 transition-colors cursor-pointer">Descargar</a>
-          <div className="flex items-center gap-4">
-            <Button variant="ghost" className="text-gray-600 dark:text-gray-300 cursor-pointer">Iniciar Sesión</Button>
-            <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-6 cursor-pointer">Registrarse</Button>
-          </div>
+          <a href="#features" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Características</a>
+          <a href="#pricing" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Planes</a>
+          <a href="https://play.google.com/store/apps/details?id=com.tesis.finan" target="_blank" rel="noopener noreferrer">
+            <Button className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-full px-6 cursor-pointer">Descargar App</Button>
+          </a>
         </div>
 
         {/* Mobile Toggle */}
@@ -45,11 +43,11 @@ export function Navbar() {
           >
             <div className="px-6 py-8 flex flex-col gap-4">
               <a href="#features" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Características</a>
-              <a href="#how-it-works" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Cómo funciona</a>
-              <a href="#pricing" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Descargar</a>
+              <a href="#pricing" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Planes</a>
               <hr className="border-gray-100 dark:border-gray-800 my-2" />
-              <Button variant="outline" className="w-full justify-center">Iniciar Sesión</Button>
-              <Button className="w-full justify-center bg-primary text-white">Registrarse</Button>
+              <a href="https://play.google.com/store/apps/details?id=com.tesis.finan" target="_blank" rel="noopener noreferrer" onClick={() => setIsOpen(false)}>
+                <Button className="w-full justify-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-full cursor-pointer">Descargar en Play Store</Button>
+              </a>
             </div>
           </motion.div>
         )}
