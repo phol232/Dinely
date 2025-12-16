@@ -22,7 +22,7 @@ export function Footer() {
           <div className="flex flex-col items-center gap-3">
             <p className="text-sm font-semibold text-gray-900 dark:text-white">Acceso Beta Exclusivo</p>
             <a href="#beta-access">
-              <button className="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-6 py-3 rounded-full font-semibold transition-all shadow-lg hover:shadow-xl cursor-pointer">
+              <button className="inline-flex items-center gap-2 bg-gradient-to-r from-orange-400 to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white px-6 py-3 rounded-full font-semibold transition-all shadow-lg hover:shadow-xl cursor-pointer">
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/>
                 </svg>
@@ -37,26 +37,26 @@ export function Footer() {
           <div>
             <h4 className="font-semibold text-gray-900 dark:text-white mb-4 text-sm">Producto</h4>
             <ul className="space-y-2">
-              <li><a href="#features" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Características</a></li>
-              <li><a href="#security" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Seguridad</a></li>
-              <li><a href="#pricing" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Planes</a></li>
+              <li><a href="#features" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Características</a></li>
+              <li><a href="#security" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Seguridad</a></li>
+              <li><a href="#pricing" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Planes</a></li>
             </ul>
           </div>
           
           <div>
             <h4 className="font-semibold text-gray-900 dark:text-white mb-4 text-sm">Legal</h4>
             <ul className="space-y-2">
-              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Privacidad</a></li>
-              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Términos</a></li>
-              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Cookies</a></li>
+              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Privacidad</a></li>
+              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Términos</a></li>
+              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Cookies</a></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-semibold text-gray-900 dark:text-white mb-4 text-sm">Contacto</h4>
             <ul className="space-y-2">
-              <li><a href="mailto:support@dinely.com" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Soporte</a></li>
-              <li><a href="mailto:hello@dinely.com" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Contactanos</a></li>
+              <li><a href="mailto:support@dinely.com" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Soporte</a></li>
+              <li><a href="mailto:hello@dinely.com" className="text-gray-600 dark:text-gray-400 hover:text-orange-600 dark:hover:text-orange-400 text-sm transition-colors">Contactanos</a></li>
             </ul>
           </div>
         </div>

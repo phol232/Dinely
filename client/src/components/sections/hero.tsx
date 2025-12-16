@@ -8,8 +8,8 @@ export function Hero() {
   return (
     <section className="relative pt-32 pb-20 overflow-hidden bg-gray-50 dark:bg-black">
       {/* Background Gradient Orbs */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-indigo-500/20 rounded-full blur-[120px] pointer-events-none" />
-      <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-purple-500/20 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-orange-400/20 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-20 right-0 w-[600px] h-[600px] bg-orange-300/20 rounded-full blur-[100px] pointer-events-none" />
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
@@ -23,7 +23,7 @@ export function Hero() {
                 ⚡ Fase Beta - Acceso Exclusivo Limitado
               </span>
               <h1 className="text-5xl lg:text-7xl font-bold tracking-tight text-gray-900 dark:text-white mb-6 leading-[1.1]">
-                Finanzas Más <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-600">Inteligentes</span> Para Un Futuro Brillante
+                Finanzas Más <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-500">Inteligentes</span> Para Un Futuro Brillante
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
                 Dinely está en fase beta exclusiva. Sé de los primeros en acceder a la inteligencia artificial que revolucionará cómo gestionas tus finanzas.
@@ -31,7 +31,7 @@ export function Hero() {
               
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                 <a href="#beta-access">
-                  <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 cursor-pointer flex items-center gap-2">
+                  <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-gradient-to-r from-orange-400 to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 cursor-pointer flex items-center gap-2">
                     <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/>
                     </svg>
@@ -99,7 +99,7 @@ export function Hero() {
               className="absolute bottom-40 -right-4 lg:right-0 z-20 bg-white dark:bg-gray-800 p-4 rounded-2xl shadow-xl hidden sm:block"
             >
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600">
+                <div className="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/></svg>
                 </div>
                 <div>

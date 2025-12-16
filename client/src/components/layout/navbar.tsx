@@ -19,10 +19,10 @@ export function Navbar() {
 
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
-          <a href="#features" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Características</a>
-          <a href="#beta-access" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Beta</a>
+          <a href="#features" className="text-sm font-medium text-gray-600 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400 transition-colors cursor-pointer">Características</a>
+          <a href="#beta-access" className="text-sm font-medium text-gray-600 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400 transition-colors cursor-pointer">Beta</a>
           <a href="#beta-access">
-            <Button className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-full px-6 cursor-pointer">Acceso Beta</Button>
+            <Button className="bg-gradient-to-r from-orange-400 to-orange-500 hover:from-orange-500 hover:to-orange-600 text-white rounded-full px-6 cursor-pointer">Acceso Beta</Button>
           </a>
         </div>
 
@@ -46,7 +46,7 @@ export function Navbar() {
               <a href="#beta-access" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Beta</a>
               <hr className="border-gray-100 dark:border-gray-800 my-2" />
               <a href="#beta-access" onClick={() => setIsOpen(false)}>
-                <Button className="w-full justify-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-full cursor-pointer">Solicitar Acceso Beta</Button>
+                <Button className="w-full justify-center bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full cursor-pointer">Solicitar Acceso Beta</Button>
               </a>
             </div>
           </motion.div>

@@ -42,12 +42,12 @@ export function Showcase() {
               transition={{ duration: 0.6 }}
               className="relative"
             >
-              <div className="absolute inset-0 bg-gradient-to-tr from-indigo-200 to-purple-100 dark:from-indigo-900/20 dark:to-purple-900/20 rounded-3xl blur-3xl opacity-40"></div>
+              <div className="absolute inset-0 bg-gradient-to-tr from-orange-200 to-orange-100 dark:from-orange-900/20 dark:to-orange-900/20 rounded-3xl blur-3xl opacity-40"></div>
               <div className="relative bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 rounded-3xl p-8 shadow-2xl">
                 <div className="grid grid-cols-2 gap-4 mb-6">
-                  <div className="bg-gradient-to-br from-indigo-50 to-indigo-100 dark:from-indigo-900/30 dark:to-indigo-900/50 rounded-2xl p-4">
+                  <div className="bg-gradient-to-br from-orange-50 to-orange-100 dark:from-orange-900/30 dark:to-orange-900/50 rounded-2xl p-4">
                     <div className="flex items-center gap-2 mb-3">
-                      <BarChart3 className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+                      <BarChart3 className="w-5 h-5 text-orange-600 dark:text-orange-400" />
                       <span className="text-xs font-semibold text-gray-600 dark:text-gray-300">Gastos</span>
                     </div>
                     <p className="text-2xl font-bold text-gray-900 dark:text-white">S/ 4,250</p>
@@ -62,11 +62,11 @@ export function Showcase() {
                     <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">↑ 8% vs mes anterior</p>
                   </div>
                 </div>
-                <div className="h-40 bg-gradient-to-t from-indigo-100/50 to-purple-50/50 dark:from-indigo-900/30 dark:to-purple-900/30 rounded-2xl flex items-end justify-center p-4 gap-1">
+                <div className="h-40 bg-gradient-to-t from-orange-100/50 to-orange-50/50 dark:from-orange-900/30 dark:to-orange-900/30 rounded-2xl flex items-end justify-center p-4 gap-1">
                   {[35, 55, 45, 65, 50, 70, 80].map((height, i) => (
                     <motion.div
                       key={i}
-                      className="flex-1 bg-gradient-to-t from-indigo-600 to-purple-500 rounded-t-lg opacity-80"
+                      className="flex-1 bg-gradient-to-t from-orange-400 to-orange-300 rounded-t-lg opacity-80"
                       style={{ height: `${height}%` }}
                       initial={{ height: 0 }}
                       whileInView={{ height: `${height}%` }}
@@ -85,7 +85,7 @@ export function Showcase() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-r from-indigo-600 via-purple-600 to-indigo-600 rounded-3xl p-8 md:p-12 text-white shadow-2xl relative overflow-hidden"
+          className="bg-gradient-to-r from-orange-400 via-orange-500 to-orange-400 rounded-3xl p-8 md:p-12 text-white shadow-2xl relative overflow-hidden"
         >
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl" />

@@ -33,11 +33,11 @@ export function BetaAccess() {
   };
 
   return (
-    <section id="beta-access" className="py-24 bg-gradient-to-b from-indigo-50 via-white to-purple-50 dark:from-indigo-950/20 dark:via-black dark:to-purple-950/20 relative overflow-hidden">
+    <section id="beta-access" className="py-24 bg-gradient-to-b from-orange-50 via-white to-orange-100 dark:from-orange-950/20 dark:via-black dark:to-orange-900/20 relative overflow-hidden">
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-indigo-300/20 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-300/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1s" }} />
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-orange-300/20 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-orange-200/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1s" }} />
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
@@ -48,7 +48,7 @@ export function BetaAccess() {
           className="max-w-2xl mx-auto"
         >
           <div className="text-center mb-12">
-            <div className="inline-block mb-6 px-4 py-2 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-sm font-bold">
+            <div className="inline-block mb-6 px-4 py-2 rounded-full bg-gradient-to-r from-orange-400 to-orange-500 text-white text-sm font-bold">
               🚀 Acceso Beta Exclusivo
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6">
@@ -79,14 +79,14 @@ export function BetaAccess() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     data-testid="input-beta-email"
-                    className="w-full pl-12 pr-4 py-4 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 transition-all"
+                    className="w-full pl-12 pr-4 py-4 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-400/20 transition-all"
                   />
                 </div>
                 <button
                   type="submit"
                   disabled={isLoading}
                   data-testid="button-beta-submit"
-                  className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 disabled:from-gray-400 disabled:to-gray-500 text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl disabled:shadow-none flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
+                  className="px-8 py-4 bg-gradient-to-r from-orange-400 to-orange-500 hover:from-orange-500 hover:to-orange-600 disabled:from-gray-400 disabled:to-gray-500 text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl disabled:shadow-none flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
                 >
                   {isLoading ? "Enviando..." : "Acceso Beta"}
                   <ArrowRight className="w-4 h-4" />
@@ -111,7 +111,7 @@ export function BetaAccess() {
               </p>
               <button
                 onClick={() => setIsSubmitted(false)}
-                className="text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 font-semibold text-sm"
+                className="text-orange-600 dark:text-orange-400 hover:text-orange-700 dark:hover:text-orange-300 font-semibold text-sm"
               >
                 Enviar otro email
               </button>
@@ -141,7 +141,7 @@ export function BetaAccess() {
               }
             ].map((benefit, i) => (
               <div key={i} className="text-center">
-                <div className="inline-block w-12 h-12 rounded-full bg-indigo-100 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-4 font-bold">
+                <div className="inline-block w-12 h-12 rounded-full bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 flex items-center justify-center mb-4 font-bold">
                   {i + 1}
                 </div>
                 <p className="font-semibold text-gray-900 dark:text-white mb-2">

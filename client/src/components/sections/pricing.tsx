@@ -87,12 +87,12 @@ export function Pricing() {
               data-testid={`pricing-card-${plan.name.toLowerCase()}`}
               className={`relative rounded-3xl border transition-all duration-300 ${
                 plan.popular
-                  ? "border-indigo-500 bg-gradient-to-br from-indigo-50/50 to-purple-50/50 dark:from-indigo-950/30 dark:to-purple-950/30 shadow-2xl md:scale-105 md:z-10"
-                  : "border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50 shadow-lg hover:shadow-xl hover:border-indigo-200 dark:hover:border-indigo-800"
+                  ? "border-orange-400 bg-gradient-to-br from-orange-50/50 to-orange-100/50 dark:from-orange-950/30 dark:to-orange-900/30 shadow-2xl md:scale-105 md:z-10"
+                  : "border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50 shadow-lg hover:shadow-xl hover:border-orange-200 dark:hover:border-orange-800"
               }`}
             >
               {plan.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-sm font-bold rounded-full">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-orange-400 to-orange-500 text-white text-sm font-bold rounded-full">
                   MÁS POPULAR
                 </div>
               )}
@@ -126,7 +126,7 @@ export function Pricing() {
                     data-testid={`button-pricing-${plan.name.toLowerCase()}`}
                     className={`w-full py-3 px-6 rounded-xl font-semibold transition-all duration-200 mb-8 cursor-pointer ${
                       plan.popular
-                        ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white hover:shadow-lg hover:-translate-y-0.5"
+                        ? "bg-gradient-to-r from-orange-400 to-orange-500 text-white hover:shadow-lg hover:-translate-y-0.5"
                         : "bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
                     }`}
                   >
@@ -137,7 +137,7 @@ export function Pricing() {
                 <div className="space-y-4">
                   {plan.features.map((feature, featureIdx) => (
                     <div key={featureIdx} className="flex items-start gap-3">
-                      <Check className="w-5 h-5 text-indigo-600 dark:text-indigo-400 flex-shrink-0 mt-0.5" />
+                      <Check className="w-5 h-5 text-orange-600 dark:text-orange-400 flex-shrink-0 mt-0.5" />
                       <span className="text-gray-700 dark:text-gray-300 text-sm">
                         {feature}
                       </span>
@@ -156,6 +156,10 @@ export function Pricing() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
+          <div className="absolute inset-0 opacity-10">
+            <div className="absolute top-20 left-0 w-96 h-96 bg-orange-300/20 rounded-full blur-3xl" />
+            <div className="absolute bottom-0 right-0 w-96 h-96 bg-orange-200/20 rounded-full blur-3xl" />
+          </div>
           <h3 className="text-2xl font-bold text-gray-900 dark:text-white text-center mb-12">
             Preguntas Frecuentes
           </h3>

@@ -18,7 +18,7 @@ const securityFeatures = [
     icon: <Eye className="w-8 h-8" />,
     title: "Privacidad Total",
     description: "Nunca compartimos tus datos con terceros sin tu consentimiento. Tu privacidad es nuestra prioridad número uno.",
-    color: "bg-purple-100 text-purple-600"
+    color: "bg-orange-100 text-orange-600"
   },
   {
     icon: <Server className="w-8 h-8" />,
@@ -78,7 +78,7 @@ export function Security() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mt-16 p-8 rounded-2xl bg-gradient-to-r from-indigo-50 to-purple-50 dark:from-indigo-900/20 dark:to-purple-900/20 border border-indigo-200 dark:border-indigo-800/50 text-center"
+          className="mt-16 p-8 rounded-2xl bg-gradient-to-r from-orange-50 to-orange-100 dark:from-orange-900/20 dark:to-orange-900/20 border border-orange-200 dark:border-orange-800/50 text-center"
         >
           <p className="text-gray-700 dark:text-gray-300">
             <span className="font-semibold">Certificado y Regulado:</span> Dinely cumple con GDPR, PCI-DSS y regulaciones financieras locales. Tus transacciones están protegidas.
