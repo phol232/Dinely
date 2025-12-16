@@ -14,19 +14,19 @@ export function Footer() {
               <span className="font-sans text-gray-900 dark:text-white">Dinely</span>
             </Link>
             <p className="text-gray-600 dark:text-gray-400 text-sm text-center md:text-left max-w-xs">
-              Gestiona tus finanzas con inteligencia artificial impulsada por LLM.
+              Beta exclusiva: Inteligencia artificial que revoluciona tus finanzas.
             </p>
           </div>
 
           {/* CTA Section */}
           <div className="flex flex-col items-center gap-3">
-            <p className="text-sm font-semibold text-gray-900 dark:text-white">Descarga Dinely hoy</p>
-            <a href="https://play.google.com/store/apps/details?id=com.tesis.finan" target="_blank" rel="noopener noreferrer">
+            <p className="text-sm font-semibold text-gray-900 dark:text-white">Acceso Beta Exclusivo</p>
+            <a href="#beta-access">
               <button className="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white px-6 py-3 rounded-full font-semibold transition-all shadow-lg hover:shadow-xl cursor-pointer">
-                <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M3 13.5h8v8.5H3z M13 3h8v8h-8z M3 3h8v8.5H3z M13 13.5h8V22h-8z"/>
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/>
                 </svg>
-                Play Store
+                Solicitar Acceso
               </button>
             </a>
           </div>

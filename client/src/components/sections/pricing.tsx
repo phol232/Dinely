@@ -119,9 +119,7 @@ export function Pricing() {
                 </div>
 
                 <a 
-                  href="https://play.google.com/store/apps/details?id=com.tesis.finan" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
+                  href="#beta-access"
                   className="w-full"
                 >
                   <button
@@ -132,7 +130,7 @@ export function Pricing() {
                         : "bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
                     }`}
                   >
-                    {plan.cta}
+                    Solicitar Beta
                   </button>
                 </a>
 

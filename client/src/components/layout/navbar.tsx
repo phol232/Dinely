@@ -20,9 +20,9 @@ export function Navbar() {
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
           <a href="#features" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Características</a>
-          <a href="#pricing" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Planes</a>
-          <a href="https://play.google.com/store/apps/details?id=com.tesis.finan" target="_blank" rel="noopener noreferrer">
-            <Button className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-full px-6 cursor-pointer">Descargar App</Button>
+          <a href="#beta-access" className="text-sm font-medium text-gray-600 hover:text-indigo-600 dark:text-gray-300 dark:hover:text-indigo-400 transition-colors cursor-pointer">Beta</a>
+          <a href="#beta-access">
+            <Button className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-full px-6 cursor-pointer">Acceso Beta</Button>
           </a>
         </div>
 
@@ -43,10 +43,10 @@ export function Navbar() {
           >
             <div className="px-6 py-8 flex flex-col gap-4">
               <a href="#features" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Características</a>
-              <a href="#pricing" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Planes</a>
+              <a href="#beta-access" className="text-lg font-medium text-gray-900 dark:text-white cursor-pointer" onClick={() => setIsOpen(false)}>Beta</a>
               <hr className="border-gray-100 dark:border-gray-800 my-2" />
-              <a href="https://play.google.com/store/apps/details?id=com.tesis.finan" target="_blank" rel="noopener noreferrer" onClick={() => setIsOpen(false)}>
-                <Button className="w-full justify-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-full cursor-pointer">Descargar en Play Store</Button>
+              <a href="#beta-access" onClick={() => setIsOpen(false)}>
+                <Button className="w-full justify-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-full cursor-pointer">Solicitar Acceso Beta</Button>
               </a>
             </div>
           </motion.div>

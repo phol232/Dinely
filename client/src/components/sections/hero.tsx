@@ -19,27 +19,27 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <span className="inline-block py-2 px-4 rounded-full bg-gradient-to-r from-indigo-50 to-purple-50 dark:from-indigo-900/30 dark:to-purple-900/30 text-indigo-600 dark:text-indigo-300 text-sm font-semibold mb-6 border border-indigo-200 dark:border-indigo-800">
-                🚀 Disponible en Play Store - Descarga Ahora
+              <span className="inline-block py-2 px-4 rounded-full bg-gradient-to-r from-orange-50 to-red-50 dark:from-orange-900/30 dark:to-red-900/30 text-orange-600 dark:text-orange-300 text-sm font-semibold mb-6 border border-orange-200 dark:border-orange-800">
+                ⚡ Fase Beta - Acceso Exclusivo Limitado
               </span>
               <h1 className="text-5xl lg:text-7xl font-bold tracking-tight text-gray-900 dark:text-white mb-6 leading-[1.1]">
                 Finanzas Más <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-600">Inteligentes</span> Para Un Futuro Brillante
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Con Dinely, todas tus cuentas, inversiones y análisis están conectados y simplificados. Gestiona movimientos, planificación y reportes en un solo lugar.
+                Dinely está en fase beta exclusiva. Sé de los primeros en acceder a la inteligencia artificial que revolucionará cómo gestionas tus finanzas.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
-                <a href="https://play.google.com/store/apps/details?id=com.tesis.finan" target="_blank" rel="noopener noreferrer">
-                  <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 cursor-pointer">
-                    <svg className="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M3 13.5h8v8.5H3z M13 3h8v8h-8z M3 3h8v8.5H3z M13 13.5h8V22h-8z"/>
+                <a href="#beta-access">
+                  <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 cursor-pointer flex items-center gap-2">
+                    <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/>
                     </svg>
-                    Descargar en Play Store
+                    Solicitar Acceso Beta
                   </Button>
                 </a>
                 <Button variant="ghost" size="lg" className="rounded-full px-8 py-6 text-lg gap-2 group">
-                  Ver Demo <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  Ver Características <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </div>
               
