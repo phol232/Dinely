@@ -61,12 +61,23 @@ Ver la guía completa en [DEPLOY.md](./DEPLOY.md)
 git push origin main
 # Luego conecta tu repo en netlify.com
 
+# Configuración en Netlify:
+# - Build command: pnpm build
+# - Publish directory: dist/public
+# - Node version: 20
+
 # Opción 2: Con Netlify CLI
 pnpm add -g netlify-cli
 netlify login
 netlify init
 netlify deploy --prod
 ```
+
+### ⚠️ Importante
+
+- El directorio de publicación es `dist/public` (no solo `dist`)
+- El archivo `_redirects` está en `client/public/` y se copia automáticamente al build
+- Asegúrate de usar Node 20 en Netlify
 
 ## 🎨 Animaciones Implementadas
 
