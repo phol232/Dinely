@@ -79,12 +79,17 @@ export function Features() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
+              whileHover={{ y: -10, scale: 1.02 }}
               data-testid={`feature-card-${feature.title.toLowerCase().replace(/\s+/g, '-')}`}
-              className="p-8 rounded-3xl border border-gray-100 dark:border-gray-800 hover:border-orange-100 dark:hover:border-orange-900/30 hover:shadow-xl hover:shadow-orange-400/10 transition-all bg-gradient-to-br from-gray-50 to-white dark:from-gray-900/50 dark:to-gray-900/30 group"
+              className="p-8 rounded-3xl border border-gray-100 dark:border-gray-800 hover:border-orange-100 dark:hover:border-orange-900/30 hover:shadow-xl hover:shadow-orange-400/10 transition-all bg-gradient-to-br from-gray-50 to-white dark:from-gray-900/50 dark:to-gray-900/30 group cursor-pointer"
             >
-              <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 ${feature.color} group-hover:scale-110 transition-transform`}>
+              <motion.div 
+                className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 ${feature.color}`}
+                whileHover={{ rotate: 360, scale: 1.2 }}
+                transition={{ duration: 0.5 }}
+              >
                 {feature.icon}
-              </div>
+              </motion.div>
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-3">
                 {feature.title}
               </h3>

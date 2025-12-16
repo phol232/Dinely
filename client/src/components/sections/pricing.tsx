@@ -84,17 +84,28 @@ export function Pricing() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
+              whileHover={{ y: -10, scale: plan.popular ? 1.05 : 1.02 }}
               data-testid={`pricing-card-${plan.name.toLowerCase()}`}
-              className={`relative rounded-3xl border transition-all duration-300 ${
+              className={`relative rounded-3xl border transition-all duration-300 cursor-pointer ${
                 plan.popular
                   ? "border-orange-400 bg-gradient-to-br from-orange-50/50 to-orange-100/50 dark:from-orange-950/30 dark:to-orange-900/30 shadow-2xl md:scale-105 md:z-10"
                   : "border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50 shadow-lg hover:shadow-xl hover:border-orange-200 dark:hover:border-orange-800"
               }`}
             >
               {plan.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-orange-400 to-orange-500 text-white text-sm font-bold rounded-full">
+                <motion.div 
+                  initial={{ scale: 0, opacity: 0, y: 0 }}
+                  whileInView={{ scale: 1, opacity: 1 }}
+                  viewport={{ once: true }}
+                  animate={{ y: [0, -5, 0] }}
+                  transition={{ 
+                    scale: { delay: 0.3, type: "spring" },
+                    y: { duration: 2, repeat: Infinity }
+                  }}
+                  className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-orange-400 to-orange-500 text-white text-sm font-bold rounded-full shadow-lg"
+                >
                   MÁS POPULAR
-                </div>
+                </motion.div>
               )}
 
               <div className="p-8">
@@ -118,21 +129,23 @@ export function Pricing() {
                   </div>
                 </div>
 
-                <a 
+                <motion.a 
                   href="#beta-access"
-                  className="w-full"
+                  className="w-full block"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
                 >
                   <button
                     data-testid={`button-pricing-${plan.name.toLowerCase()}`}
                     className={`w-full py-3 px-6 rounded-xl font-semibold transition-all duration-200 mb-8 cursor-pointer ${
                       plan.popular
-                        ? "bg-gradient-to-r from-orange-400 to-orange-500 text-white hover:shadow-lg hover:-translate-y-0.5"
+                        ? "bg-gradient-to-r from-orange-400 to-orange-500 text-white hover:shadow-lg"
                         : "bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
                     }`}
                   >
                     Solicitar Beta
                   </button>
-                </a>
+                </motion.a>
 
                 <div className="space-y-4">
                   {plan.features.map((feature, featureIdx) => (
