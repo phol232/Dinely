@@ -4,22 +4,23 @@ import { Hero } from "@/components/sections/hero";
 import { Features } from "@/components/sections/features";
 import { Showcase } from "@/components/sections/showcase";
 import { Security } from "@/components/sections/security";
+import { Contact } from "@/components/sections/contact";
 import { BetaAccess } from "@/components/sections/beta-access";
 import { Pricing } from "@/components/sections/pricing";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white dark:bg-black font-sans selection:bg-indigo-500/30">
+    <div className="min-h-screen bg-white dark:bg-black font-sans selection:bg-orange-500/30">
       <Navbar />
       <main>
         <Hero />
         <Features />
         <Showcase />
         <Security />
+        <Contact />
         <BetaAccess />
         <Pricing />
         
-        {/* Final CTA Section */}
         <section className="py-20 bg-gradient-to-r from-orange-400 via-orange-500 to-orange-400 text-white relative overflow-hidden">
           <div className="absolute inset-0 opacity-20">
             <div className="absolute top-0 left-1/4 w-96 h-96 bg-white rounded-full blur-3xl" />
