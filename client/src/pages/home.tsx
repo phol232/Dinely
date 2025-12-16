@@ -13,16 +13,14 @@ export default function Home() {
         <Features />
         <Showcase />
         
-        {/* Testimonials / Social Proof Section */}
-        <section className="py-20 border-t border-gray-100 dark:border-gray-800">
+        {/* CTA Section */}
+        <section className="py-16 bg-gradient-to-r from-indigo-600 to-purple-700 text-white">
           <div className="container mx-auto px-6 text-center">
-            <p className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-8">Confían en nosotros</p>
-            <div className="flex flex-wrap justify-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
-              {/* Simple SVG Logos for placeholder */}
-              {[1, 2, 3, 4, 5].map((i) => (
-                <div key={i} className="h-8 w-32 bg-gray-300 dark:bg-gray-700 rounded animate-pulse"></div>
-              ))}
-            </div>
+            <h2 className="text-4xl font-bold mb-4">Únete a Dinely Beta</h2>
+            <p className="text-xl opacity-90 mb-8">Gestiona tu dinero inteligentemente. Descarga gratis en Play Store.</p>
+            <button className="inline-block bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-colors shadow-xl">
+              Descargar Ahora
+            </button>
           </div>
         </section>
       </main>

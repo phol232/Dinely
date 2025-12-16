@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { PhoneMockup } from "@/components/ui/phone-mockup";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
+import movimientosImg from "@assets/image_1765861410224.png";
 
 export function Hero() {
   return (
@@ -19,18 +20,18 @@ export function Hero() {
               transition={{ duration: 0.5 }}
             >
               <span className="inline-block py-1 px-3 rounded-full bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-300 text-sm font-semibold mb-6">
-                Propuesta de Valor Instantánea
+                Ahora en Beta - Descarga en Play Store
               </span>
               <h1 className="text-5xl lg:text-7xl font-bold tracking-tight text-gray-900 dark:text-white mb-6 leading-[1.1]">
                 Finanzas Más <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-purple-600">Inteligentes</span> Para Un Futuro Brillante
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Todas tus cuentas, inversiones y análisis conectados y simplificados. Gestiona tus movimientos, planificación y reportes en un solo lugar.
+                Con Dinely, todas tus cuentas, inversiones y análisis están conectados y simplificados. Gestiona movimientos, planificación y reportes en un solo lugar.
               </p>
               
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
                 <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
-                  Regístrate Gratis
+                  Descargar Ahora
                 </Button>
                 <Button variant="ghost" size="lg" className="rounded-full px-8 py-6 text-lg gap-2 group">
                   Ver Demo <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -61,7 +62,7 @@ export function Hero() {
               className="relative z-10"
             >
               <PhoneMockup 
-                src="attached_assets/image_1765861410224.png" 
+                src={movimientosImg}
                 alt="App Dashboard"
                 className="rotate-[-6deg] translate-y-10 lg:translate-x-10 hover:rotate-0 transition-transform duration-500"
               />

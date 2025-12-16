@@ -79,9 +79,9 @@ export function Features() {
           {/* Call to Action Card */}
           <div className="p-8 rounded-3xl bg-gradient-to-br from-indigo-600 to-purple-700 text-white flex flex-col justify-center items-start shadow-xl">
             <h3 className="text-2xl font-bold mb-4">¿Listo para empezar?</h3>
-            <p className="mb-6 opacity-90">Únete a miles de usuarios que ya mejoraron sus finanzas.</p>
+            <p className="mb-6 opacity-90">Descarga Dinely ahora en Play Store y mejora tus finanzas.</p>
             <button className="bg-white text-indigo-600 px-6 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-colors">
-              Crear cuenta gratis
+              Descargar Gratis
             </button>
           </div>
         </div>

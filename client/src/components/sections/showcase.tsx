@@ -1,5 +1,7 @@
 import { PhoneMockup } from "@/components/ui/phone-mockup";
 import { Check } from "lucide-react";
+import planificacionImg from "@assets/image_1765861420929.png";
+import deudaImg from "@assets/Captura_de_pantalla_2025-12-16_a_la(s)_12.03.48_a._m._1765861430513.png";
 
 export function Showcase() {
   return (
@@ -11,7 +13,7 @@ export function Showcase() {
              <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-tr from-green-200 to-emerald-100 dark:from-green-900/20 dark:to-emerald-900/20 rounded-full blur-3xl opacity-50 transform -translate-x-10"></div>
                 <PhoneMockup 
-                  src="attached_assets/image_1765861420929.png" 
+                  src={planificacionImg}
                   alt="Pantalla de Planificación"
                   className="rotate-3"
                 />
@@ -71,7 +73,7 @@ export function Showcase() {
              <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-tr from-red-200 to-orange-100 dark:from-red-900/20 dark:to-orange-900/20 rounded-full blur-3xl opacity-50 transform translate-x-10"></div>
                 <PhoneMockup 
-                  src="attached_assets/Captura_de_pantalla_2025-12-16_a_la(s)_12.03.48_a._m._1765861430513.png" 
+                  src={deudaImg}
                   alt="Pantalla de Deudas"
                   className="-rotate-3"
                 />
