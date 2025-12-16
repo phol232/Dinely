@@ -118,16 +118,23 @@ export function Pricing() {
                   </div>
                 </div>
 
-                <button
-                  data-testid={`button-pricing-${plan.name.toLowerCase()}`}
-                  className={`w-full py-3 px-6 rounded-xl font-semibold transition-all duration-200 mb-8 ${
-                    plan.popular
-                      ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white hover:shadow-lg hover:-translate-y-0.5"
-                      : "bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
-                  }`}
+                <a 
+                  href="https://play.google.com/store/apps/details?id=com.tesis.finan" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-full"
                 >
-                  {plan.cta}
-                </button>
+                  <button
+                    data-testid={`button-pricing-${plan.name.toLowerCase()}`}
+                    className={`w-full py-3 px-6 rounded-xl font-semibold transition-all duration-200 mb-8 cursor-pointer ${
+                      plan.popular
+                        ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white hover:shadow-lg hover:-translate-y-0.5"
+                        : "bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700"
+                    }`}
+                  >
+                    {plan.cta}
+                  </button>
+                </a>
 
                 <div className="space-y-4">
                   {plan.features.map((feature, featureIdx) => (
