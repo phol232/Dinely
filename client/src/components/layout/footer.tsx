@@ -32,8 +32,37 @@ export function Footer() {
           </div>
         </div>
 
+        {/* Links Section */}
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-8 my-12">
+          <div>
+            <h4 className="font-semibold text-gray-900 dark:text-white mb-4 text-sm">Producto</h4>
+            <ul className="space-y-2">
+              <li><a href="#features" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Características</a></li>
+              <li><a href="#security" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Seguridad</a></li>
+              <li><a href="#pricing" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Planes</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 className="font-semibold text-gray-900 dark:text-white mb-4 text-sm">Legal</h4>
+            <ul className="space-y-2">
+              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Privacidad</a></li>
+              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Términos</a></li>
+              <li><a href="#" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Cookies</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-gray-900 dark:text-white mb-4 text-sm">Contacto</h4>
+            <ul className="space-y-2">
+              <li><a href="mailto:support@dinely.com" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Soporte</a></li>
+              <li><a href="mailto:hello@dinely.com" className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-sm transition-colors">Contactanos</a></li>
+            </ul>
+          </div>
+        </div>
+
         {/* Bottom Section */}
-        <div className="border-t border-gray-200 dark:border-gray-800 mt-12 pt-8 text-center">
+        <div className="border-t border-gray-200 dark:border-gray-800 pt-8 text-center">
           <p className="text-gray-500 dark:text-gray-400 text-sm">
             © 2025 Dinely. Todos los derechos reservados.
           </p>

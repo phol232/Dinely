@@ -3,6 +3,7 @@ import { Footer } from "@/components/layout/footer";
 import { Hero } from "@/components/sections/hero";
 import { Features } from "@/components/sections/features";
 import { Showcase } from "@/components/sections/showcase";
+import { Security } from "@/components/sections/security";
 import { Pricing } from "@/components/sections/pricing";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
         <Hero />
         <Features />
         <Showcase />
+        <Security />
         <Pricing />
         
         {/* Final CTA Section */}
